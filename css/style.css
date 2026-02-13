@@ -1,0 +1,99 @@
+/* .btn1 , .btn2{
+    padding: 10px 20px;
+    background-color: blue;
+    color: white;
+    border: none;
+    transform: translate(50% , 50%);
+    border-radius: 5px;
+    cursor: pointer;
+    transition: 0.002s;
+
+}
+.btn1:active , .btn2:active{
+    background-color: rgb(6, 6, 131);
+    transform: scale(1.09, 1.09);
+}
+.div1 , .div2{
+    margin-top: 20px;
+    font-size: 90px;
+    font-weight: bold;
+} */
+
+body{
+    background-color: black;
+}
+summary{
+    color: white;
+    text-align: center;
+}
+/* p{
+    font-size: 200px;
+    text-align: center;
+    background-image: url(../images/love-flowers-pictures-bkl3x2ej76mjyo2i.jpg);
+    background-size: contain;
+    background-clip: text;
+    color: transparent;
+    animation: animate 4s linear infinite;
+
+}
+
+@keyframes animate {
+    0%{
+        background-position: 0%;
+    }
+    50%{
+        background-position: 100%;
+    }
+    100%{
+        background-position: 0%;
+    }
+    
+} */
+
+
+
+
+
+p{
+    background-image: url(../images/love-flowers-pictures-bkl3x2ej76mjyo2i.jpg);
+    background-clip: text;
+    background-size: contain;
+    color: transparent;
+    animation: heba 3s linear infinite;
+    font-size: 80px;
+    text-align: center;
+    margin-top: 200px;
+    text-shadow: 1px rgba(255, 247, 247, 0.781);
+}
+@keyframes heba {
+    0%{
+        background-position: 0%;
+    }
+    50%{
+        background-position: 100%;
+    }
+    100%{
+        background-position: 0%;
+    }
+    
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
